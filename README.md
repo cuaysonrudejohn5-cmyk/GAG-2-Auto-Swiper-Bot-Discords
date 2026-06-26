@@ -1,0 +1,1 @@
+# GAG-2-Auto-Swiper-Bot-Discords
